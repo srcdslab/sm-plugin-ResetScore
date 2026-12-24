@@ -13,7 +13,7 @@ public Plugin myinfo =
 	name = "ResetScore",
 	author = "ire.",
 	description = "Reset your score",
-	version = "1.1.5",
+	version = "1.1.6",
 };
 
 public void OnPluginStart()
